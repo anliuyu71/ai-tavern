@@ -4,15 +4,18 @@ using UnityEngine;
 
 public class GameApp : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
+    [SerializeField] private GameLoopController gameLoopController;
+    private void Start()
     {
-        
+        Initialize();
+        StartNewGame();
     }
-
-    // Update is called once per frame
-    void Update()
+    private void Initialize()
     {
-        
+        //先留空，后面系统变多再把初始化的东西放在这里
+    }
+    private void StartNewGame()
+    {
+        gameLoopController.StartNewGame();
     }
 }
