@@ -243,6 +243,9 @@ GameObject:
   - component: {fileID: 528703530}
   - component: {fileID: 528703529}
   - component: {fileID: 528703528}
+  - component: {fileID: 528703531}
+  - component: {fileID: 528703532}
+  - component: {fileID: 528703533}
   m_Layer: 0
   m_Name: GameRoot
   m_TagString: Untagged
@@ -263,6 +266,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gameLoopController: {fileID: 528703530}
+  npcManager: {fileID: 528703531}
+  schedulePlanner: {fileID: 528703532}
 --- !u!4 &528703527
 Transform:
   m_ObjectHideFlags: 0
@@ -321,6 +326,46 @@ MonoBehaviour:
   timeSystem: {fileID: 528703528}
   playerActionQuota: {fileID: 528703529}
   mainHudView: {fileID: 2003425012}
+  npcManager: {fileID: 528703531}
+  schedulePlanner: {fileID: 528703532}
+  presenceResolver: {fileID: 528703533}
+  npcRosterView: {fileID: 2013913746}
+--- !u!114 &528703531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528703525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6347019e7d33456499a86f3b5828b88d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &528703532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528703525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25ca1194ac8584646a1dabbea6e72138, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &528703533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528703525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea7b5c801a4799e4288897237f228112, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!224 &628477580 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1052852542491439548, guid: 02fc9338959e74146ac86f63de2e57d8, type: 3}
@@ -449,6 +494,17 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 733eb2af7b2d38642b9989b2b05363c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &2013913746 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4919381211679973756, guid: 5de46e12e541d1a44a351cb87ba71ace, type: 3}
+  m_PrefabInstance: {fileID: 7675283929575877508}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f38a098277da601478c286b0f15c6ea1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &2034264099
@@ -1112,6 +1168,34 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 211014183}
     m_Modifications:
+    - target: {fileID: 900269579818239771, guid: 5de46e12e541d1a44a351cb87ba71ace, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 900269579818239771, guid: 5de46e12e541d1a44a351cb87ba71ace, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 900269579818239771, guid: 5de46e12e541d1a44a351cb87ba71ace, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 900269579818239771, guid: 5de46e12e541d1a44a351cb87ba71ace, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7541233059019621715, guid: 5de46e12e541d1a44a351cb87ba71ace, type: 3}
+      propertyPath: m_fontSize
+      value: 28
+      objectReference: {fileID: 0}
+    - target: {fileID: 7541233059019621715, guid: 5de46e12e541d1a44a351cb87ba71ace, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 28
+      objectReference: {fileID: 0}
+    - target: {fileID: 7675283929610142796, guid: 5de46e12e541d1a44a351cb87ba71ace, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7675283930466751482, guid: 5de46e12e541d1a44a351cb87ba71ace, type: 3}
       propertyPath: m_Name
       value: NpcArea
