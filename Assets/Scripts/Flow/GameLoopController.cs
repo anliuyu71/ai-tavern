@@ -13,11 +13,21 @@ public class GameLoopController : MonoBehaviour
     [SerializeField] private PresenceResolver presenceResolver;
     [SerializeField] private NpcRosterView npcRosterView;
 
+    [SerializeField] private EventPanelView eventPanelView;
+
+    private WorldState worldState;
+    private EventDirector eventDirector;
+
     //将启动放到GameApp中
     //private void Start()
     //{
     //    StartNewGame();
     //}
+    public void Initialize(WorldState worldState,EventDirector eventDirector)
+    {
+        this.worldState = worldState;
+        this.eventDirector = eventDirector;
+    }
     public void StartNewGame()
     {
         timeSystem.StartNewGame();
@@ -37,6 +47,13 @@ public class GameLoopController : MonoBehaviour
         RefreshState();
     }
     //对UI进行更新
+    /// <summary>
+    /// 刷新顶部 HUD
+    /// 算当前在场 NPC
+    /// 刷新 NPC 列表
+    /// 解析当前时段事件
+    /// 打印主/次事件日志
+    /// </summary>
     private void RefreshState()
     {
         mainHudView.Refresh(
@@ -51,7 +68,40 @@ public class GameLoopController : MonoBehaviour
             );
 
         npcRosterView.Refresh(presentNpcs);
+        
+
+        eventDirector.ResolveCurrentSlotEvents(
+            timeSystem.CurrentSlot,
+            presentNpcs,
+            worldState
+            );
+
+        eventPanelView.Refresh(
+            eventDirector.CurrentMainEvent,
+            eventDirector.CurrentSideEvent,
+            npcManager
+            );
+
+
         Debug.Log($"第 {timeSystem.CurrentDay} 天 / {timeSystem.GetCurrentSlotText()} / 剩余对话 {playerActionQuota.RemainingTalkCount}");
+
+        if (eventDirector.CurrentMainEvent != null)
+        {
+            Debug.Log($"主事件：{eventDirector.CurrentMainEvent.Title}");
+        }
+        else
+        {
+            Debug.Log("主事件：未生成");
+        }
+
+        if (eventDirector.CurrentSideEvent != null)
+        {
+            Debug.Log($"次事件：{eventDirector.CurrentSideEvent.Title}");
+        }
+        else
+        {
+            Debug.Log("次事件：无");
+        }
     }
     private void StartDay()
     {
