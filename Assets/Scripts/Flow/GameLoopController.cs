@@ -56,11 +56,7 @@ public class GameLoopController : MonoBehaviour
     /// </summary>
     private void RefreshState()
     {
-        mainHudView.Refresh(
-            timeSystem.CurrentDay,
-            timeSystem.GetCurrentSlotText(),
-            playerActionQuota.RemainingTalkCount
-            );
+        RefreshHud();
 
         List<NpcRuntimeState> presentNpcs = presenceResolver.ResolvePresenceNpcs(
             timeSystem.CurrentSlot,
@@ -102,6 +98,18 @@ public class GameLoopController : MonoBehaviour
         {
             Debug.Log("次事件：无");
         }
+    }
+    private void RefreshHud()
+    {
+        mainHudView.Refresh(
+            timeSystem.CurrentDay,
+            timeSystem.GetCurrentSlotText(),
+            playerActionQuota.RemainingTalkCount
+            );
+    }
+    public void RefreshHudOnly()
+    {
+        RefreshHud();
     }
     private void StartDay()
     {
