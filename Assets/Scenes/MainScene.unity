@@ -248,6 +248,10 @@ GameObject:
   - component: {fileID: 528703533}
   - component: {fileID: 528703534}
   - component: {fileID: 528703535}
+  - component: {fileID: 528703536}
+  - component: {fileID: 528703537}
+  - component: {fileID: 528703538}
+  - component: {fileID: 528703539}
   m_Layer: 0
   m_Name: GameRoot
   m_TagString: Untagged
@@ -334,6 +338,8 @@ MonoBehaviour:
   presenceResolver: {fileID: 528703533}
   npcRosterView: {fileID: 2013913746}
   eventPanelView: {fileID: 1771050633}
+  dailyLogSystem: {fileID: 528703539}
+  dailySummaryView: {fileID: 1831816988}
 --- !u!114 &528703531
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -399,6 +405,58 @@ MonoBehaviour:
   gameLoopController: {fileID: 528703530}
   eventDirector: {fileID: 528703534}
   npcRosterView: {fileID: 2013913746}
+  ruleValidator: {fileID: 528703536}
+  consequenceResolver: {fileID: 528703537}
+  effectApplier: {fileID: 528703538}
+  dailyLogSystem: {fileID: 528703539}
+--- !u!114 &528703536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528703525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f272166904c98142a605b570b4e6761, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &528703537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528703525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b93e574d8b1cb3549b7db6c389799683, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &528703538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528703525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25d86dbb73f12dc448847318fd68fc22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &528703539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528703525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c381f9eb4dd7414089992ea1884a2a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!224 &628477580 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1052852542491439548, guid: 02fc9338959e74146ac86f63de2e57d8, type: 3}
@@ -540,6 +598,17 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1831816988 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5818320716246424675, guid: 7eef0abd6b31a1d4c9b159147b80bc55, type: 3}
+  m_PrefabInstance: {fileID: 1884362741439422515}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1025784b7bf5dc3459c09121fa2adc61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!224 &2003425009 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1884360218654018513, guid: 28961441d1b83444ba1d83b646961390, type: 3}
@@ -888,6 +957,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 211014183}
     m_Modifications:
+    - target: {fileID: 1884362739559384941, guid: 7eef0abd6b31a1d4c9b159147b80bc55, type: 3}
+      propertyPath: m_fontSize
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 1884362739559384941, guid: 7eef0abd6b31a1d4c9b159147b80bc55, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 18
+      objectReference: {fileID: 0}
     - target: {fileID: 1884362739734136568, guid: 7eef0abd6b31a1d4c9b159147b80bc55, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

@@ -58,8 +58,10 @@
   <ItemGroup>
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SkewTextExample.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SimpleScript.cs" />
+    <Compile Include="Assets\Scripts\UI\NpcListItemView.cs" />
     <Compile Include="Assets\Scripts\Event\TavernEventInstance.cs" />
     <Compile Include="Assets\Scripts\Event\EventTemplateData.cs" />
+    <Compile Include="Assets\Scripts\Dialogue\DialogueController.cs" />
     <Compile Include="Assets\Scripts\World\RumorRecord.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01_UGUI.cs" />
     <Compile Include="Assets\Scripts\Data\Npc\NpcProfileData.cs" />
@@ -103,15 +105,22 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\DropdownSample.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexColorCycler.cs" />
+    <Compile Include="Assets\Scripts\UI\DialoguePanelView.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TeleType.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexZoom.cs" />
     <Compile Include="Assets\Scripts\Flow\GameLoopController.cs" />
     <Compile Include="Assets\Scripts\Schedule\SchedulePlanner.cs" />
     <Compile Include="Assets\Scripts\World\TemporaryStateRecord.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01.cs" />
-    <Compile Include="Assets\Scripts\UI\DialoguePanelView.cs" />
-    <Compile Include="Assets\Scripts\Dialogue\DialogueController.cs" />
-    <Compile Include="Assets\Scripts\UI\NpcListItemView.cs" />
+    <Compile Include="Assets\Scripts\Data\Rule\ValidationResult.cs" />
+    <Compile Include="Assets\Scripts\Data\Rule\ConsequenceTemplateData.cs" />
+    <Compile Include="Assets\Scripts\Rule\RuleValidator.cs" />
+    <Compile Include="Assets\Scripts\Data\Dialogue\PlayerIntentParseResult.cs" />
+    <Compile Include="Assets\Scripts\Rule\ConsequenceResolver.cs" />
+    <Compile Include="Assets\Scripts\Rule\EffectApplier.cs" />
+    <Compile Include="Assets\Scripts\Log\PlayerJournalEntry.cs" />
+    <Compile Include="Assets\Scripts\Log\DailyLogSystem.cs" />
+    <Compile Include="Assets\Scripts\UI\DailySummaryView.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
