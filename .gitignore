@@ -1,18 +1,31 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
+﻿# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
 [Oo]bj/
-[Bb]in/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.vs/
 
-# Other files and folders
-.settings/
+# Visual Studio / Rider
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Unity crash reports
+sysinfo.txt
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# OS files
+.DS_Store
+Thumbs.db

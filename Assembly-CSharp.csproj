@@ -75,6 +75,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark04.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ChatController.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshProFloatingText.cs" />
+    <Compile Include="Assets\Scripts\Dialogue\AiIntentInterpreter.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\EnvMapAnimator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_UiFrameRateCounter.cs" />
@@ -100,9 +101,11 @@
     <Compile Include="Assets\Scripts\Log\PlayerJournalEntry.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshSpawner.cs" />
     <Compile Include="Assets\Scripts\UI\EventPanelView.cs" />
+    <Compile Include="Assets\Scripts\Data\Dialogue\IntentParseContext.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark03.cs" />
     <Compile Include="Assets\Scripts\Npc\NpcRuntimeState.cs" />
     <Compile Include="Assets\Scripts\World\FactRecord.cs" />
+    <Compile Include="Assets\Scripts\Data\Dialogue\DeepSeekIntentParseDto.cs" />
     <Compile Include="Assets\Scripts\Rule\ConsequenceResolver.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_FrameRateCounter.cs" />
     <Compile Include="Assets\Scripts\Event\EventDirector.cs" />
@@ -119,12 +122,9 @@
     <Compile Include="Assets\Scripts\Flow\GameLoopController.cs" />
     <Compile Include="Assets\Scripts\Schedule\SchedulePlanner.cs" />
     <Compile Include="Assets\Scripts\World\TemporaryStateRecord.cs" />
+    <Compile Include="Assets\Scripts\Dialogue\AiDialogueGenerator.cs" />
     <Compile Include="Assets\Scripts\Rule\RuleValidator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01.cs" />
-    <Compile Include="Assets\Scripts\Dialogue\AiIntentInterpreter.cs" />
-    <Compile Include="Assets\Scripts\Data\Dialogue\DeepSeekIntentParseDto.cs" />
-    <Compile Include="Assets\Scripts\Data\Dialogue\IntentParseContext.cs" />
-    <Compile Include="Assets\Scripts\Dialogue\AiDialogueGenerator.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
