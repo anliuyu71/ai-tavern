@@ -252,6 +252,8 @@ GameObject:
   - component: {fileID: 528703537}
   - component: {fileID: 528703538}
   - component: {fileID: 528703539}
+  - component: {fileID: 528703540}
+  - component: {fileID: 528703541}
   m_Layer: 0
   m_Name: GameRoot
   m_TagString: Untagged
@@ -409,6 +411,8 @@ MonoBehaviour:
   consequenceResolver: {fileID: 528703537}
   effectApplier: {fileID: 528703538}
   dailyLogSystem: {fileID: 528703539}
+  aiIntentInterpreter: {fileID: 528703540}
+  aiDialogueGenerator: {fileID: 528703541}
 --- !u!114 &528703536
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -457,6 +461,36 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c381f9eb4dd7414089992ea1884a2a0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &528703540
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528703525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e68797084d84ce9458871fbd48af1732, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  apiBaseUrl: https://api.deepseek.com
+  apiKey: sk-265b92eba6e9400fb89dc18cbc915a8f
+  modelName: deepseek-v4-flash
+--- !u!114 &528703541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528703525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f62d3fa117bf6af4cacc5baf7a7c67e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  apiBaseUrl: https://api.deepseek.com
+  apiKey: sk-265b92eba6e9400fb89dc18cbc915a8f
+  modelName: deepseek-v4-flash
 --- !u!224 &628477580 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1052852542491439548, guid: 02fc9338959e74146ac86f63de2e57d8, type: 3}
